@@ -4,6 +4,6 @@ RSS, Atom and general feed parsing and generating
 
 |---------+--------------------------------------------|
 | source  | git:https://github.com/shinmera/feeder.git |
-| commit  | 9a5ca6f                                    |
+| commit  | 3a1c35c                                    |
 | systems | feeder                                     |
 |---------+--------------------------------------------|
